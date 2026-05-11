@@ -1,0 +1,14 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/HasieraEszena.unity
+    guid: 57eb1dc63371e6d43897687b384fe980
+  - enabled: 1
+    path: Assets/Scenes/JokoaEszena.unity
+    guid: 47c4769c4f42dca43bcde2b50358729f
+  m_configObjects: {}

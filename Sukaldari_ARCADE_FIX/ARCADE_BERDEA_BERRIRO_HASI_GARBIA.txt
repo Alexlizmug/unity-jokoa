@@ -1,0 +1,4 @@
+Konponduta:
+- Botoi berdea T / 1 / NumPad1 partida amaitzean: BERRIRO HASI.
+- Ez du eszena berriro kargatzen; objektuak garbitu eta HasieratuBerriz() egiten du.
+- Horrela Scene/Build Settings erroreak saihesten dira.

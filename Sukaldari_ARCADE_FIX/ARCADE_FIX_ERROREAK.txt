@@ -1,0 +1,17 @@
+ARCADE FIX — Console erroreak
+
+Konponduta:
+- AutoMontatuJokoa.cs-k EditorSceneManager.OpenScene() erabiltzen zuen Play Mode barruan.
+- Orain edit mode-an bakarrik irekitzen du eszena.
+- Play Mode barruan ez du OpenScene deitzen, beraz InvalidOperationException desagertu behar da.
+
+UnityConnectWebRequestException:
+- Unity kontu/zerbitzuen login edo internet token errorea da.
+- Ez da jokoaren errorea eta build-a egiteko normalean ez du trabatu behar.
+- Nahi baduzu, Unity-n Sign out / Sign in egin edo Services/Cloud desaktibatu.
+
+Ireki:
+1. Deskonprimitu C:\Unity\Sukaldari_ARCADE_FIX\
+2. Unity Hub > Add > Sukaldari_ARCADE_FIX
+3. Ireki Assets/Scenes/HasieraEszena.unity
+4. Sakatu Play

@@ -1,0 +1,24 @@
+ARCADE bertsioa — egindako aldaketak
+
+Bakarrik aldatu da zuk esandakoa:
+1) Arcade kontrolak:
+   - Joystick ezkerra: A edo Ezker gezia
+   - Joystick eskuina: D edo Eskuin gezia
+   - Joystick gora: W edo Gora gezia
+   - Joystick behera: S edo Behera gezia
+
+2) Puntuazioa:
+   - Hanburgesa: +2 puntu
+   - Kafea: +1 puntu
+   - Denbora ez da gehitzen.
+
+3) Bizitzak:
+   - 3 bizitza mantentzen dira.
+   - Olioa edo plater hautsia hartzean bizitza bat kentzen da.
+   - 3 bizitzak galtzean jokoa bukatzen da.
+
+4) Zailtasuna:
+   - Mailaz igotzean produktuak azkarrago doaz.
+   - Spawner-a azkarrago bihurtzen da maila altuetan.
+
+Gainerakoa dagoen bezala mantendu da.

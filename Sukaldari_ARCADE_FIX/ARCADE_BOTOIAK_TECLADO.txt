@@ -1,0 +1,15 @@
+ARCADE BOTOIAK - TEKLATU MODUA
+
+Joystik:
+Gora: W edo gezi gora
+Behera: S edo gezi behera
+Ezkerra: A edo gezi ezkerra
+Eskubia: D edo gezi eskubia
+
+Botoiak, zuk bidalitako TXTaren arabera:
+Berdea: T  / 1  -> jokoa hasi, berriro hasi, lehen aukera
+Horia: G   / 4  -> produktuak/aukerak, bigarren aukera
+Urdina: Y  / 2  -> jokoa hasi edo bigarren aukera
+Gorria: H  / 5  -> irten edo menu nagusira
+Txuria Gora: U / 3 -> atzera produktuetatik
+Txuria Behera: J / 6 -> atzera produktuetatik

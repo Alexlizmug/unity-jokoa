@@ -1,0 +1,157 @@
+{
+  "context": {
+    "projectPath": "C:/Users/alexl/Downloads/Sukaldari_ARCADE_BERDEA_BERRIRO_HASI_FINAL_GARBIA/Sukaldari_ARCADE_FIX/Packages",
+    "unityVersion": "6000.4.2f1"
+  },
+  "inputs": [
+    "C:\\Users\\alexl\\Downloads\\Sukaldari_ARCADE_BERDEA_BERRIRO_HASI_FINAL_GARBIA\\Sukaldari_ARCADE_FIX\\Packages\\manifest.json",
+    "C:\\Users\\alexl\\Downloads\\Sukaldari_ARCADE_BERDEA_BERRIRO_HASI_FINAL_GARBIA\\Sukaldari_ARCADE_FIX\\Packages\\packages-lock.json",
+    "C:\\Program Files\\Unity\\Hub\\Editor\\6000.4.2f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\BuiltInPackagesCombined.sha1"
+  ],
+  "outputs": {
+    "com.unity.2d.sprite@1.0.0": {
+      "name": "com.unity.2d.sprite",
+      "displayName": "2D Sprite",
+      "resolvedPath": "C:\\Users\\alexl\\Downloads\\Sukaldari_ARCADE_BERDEA_BERRIRO_HASI_FINAL_GARBIA\\Sukaldari_ARCADE_FIX\\Library\\PackageCache\\com.unity.2d.sprite@929df5adbb1f",
+      "fingerprint": "929df5adbb1fa0f2e55b55a7cfb69bde65a57b7d",
+      "editorCompatibility": "2019.2.0a1",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.2d.tilemap@1.0.0": {
+      "name": "com.unity.2d.tilemap",
+      "displayName": "2D Tilemap Editor",
+      "resolvedPath": "C:\\Users\\alexl\\Downloads\\Sukaldari_ARCADE_BERDEA_BERRIRO_HASI_FINAL_GARBIA\\Sukaldari_ARCADE_FIX\\Library\\PackageCache\\com.unity.2d.tilemap@c457c5249013",
+      "fingerprint": "c457c5249013beed66a11f777c91a4fb12142f14",
+      "editorCompatibility": "2019.2.0a1",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.textmeshpro@5.0.0": {
+      "name": "com.unity.textmeshpro",
+      "displayName": "TextMeshPro",
+      "resolvedPath": "C:\\Users\\alexl\\Downloads\\Sukaldari_ARCADE_BERDEA_BERRIRO_HASI_FINAL_GARBIA\\Sukaldari_ARCADE_FIX\\Library\\PackageCache\\com.unity.textmeshpro@53f43edfd2e0",
+      "fingerprint": "53f43edfd2e0bf2438ca6e2038ba12107a181253",
+      "editorCompatibility": "2023.2.0a1",
+      "version": "5.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.ugui@2.0.0": {
+      "name": "com.unity.ugui",
+      "displayName": "uGUI",
+      "resolvedPath": "C:\\Users\\alexl\\Downloads\\Sukaldari_ARCADE_BERDEA_BERRIRO_HASI_FINAL_GARBIA\\Sukaldari_ARCADE_FIX\\Library\\PackageCache\\com.unity.ugui@d8a2716f3013",
+      "fingerprint": "d8a2716f30132e533c8f0cd850b4ba55bd18c2a6",
+      "editorCompatibility": "2019.2.0a1",
+      "version": "2.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.adaptiveperformance@1.0.0": {
+      "name": "com.unity.modules.adaptiveperformance",
+      "displayName": "Adaptive Performance",
+      "resolvedPath": "C:\\Users\\alexl\\Downloads\\Sukaldari_ARCADE_BERDEA_BERRIRO_HASI_FINAL_GARBIA\\Sukaldari_ARCADE_FIX\\Library\\PackageCache\\com.unity.modules.adaptiveperformance",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.audio@1.0.0": {
+      "name": "com.unity.modules.audio",
+      "displayName": "Audio",
+      "resolvedPath": "C:\\Users\\alexl\\Downloads\\Sukaldari_ARCADE_BERDEA_BERRIRO_HASI_FINAL_GARBIA\\Sukaldari_ARCADE_FIX\\Library\\PackageCache\\com.unity.modules.audio",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.physics2d@1.0.0": {
+      "name": "com.unity.modules.physics2d",
+      "displayName": "Physics 2D",
+      "resolvedPath": "C:\\Users\\alexl\\Downloads\\Sukaldari_ARCADE_BERDEA_BERRIRO_HASI_FINAL_GARBIA\\Sukaldari_ARCADE_FIX\\Library\\PackageCache\\com.unity.modules.physics2d",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.ui@1.0.0": {
+      "name": "com.unity.modules.ui",
+      "displayName": "UI",
+      "resolvedPath": "C:\\Users\\alexl\\Downloads\\Sukaldari_ARCADE_BERDEA_BERRIRO_HASI_FINAL_GARBIA\\Sukaldari_ARCADE_FIX\\Library\\PackageCache\\com.unity.modules.ui",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.vectorgraphics@1.0.0": {
+      "name": "com.unity.modules.vectorgraphics",
+      "displayName": "Vector Graphics",
+      "resolvedPath": "C:\\Users\\alexl\\Downloads\\Sukaldari_ARCADE_BERDEA_BERRIRO_HASI_FINAL_GARBIA\\Sukaldari_ARCADE_FIX\\Library\\PackageCache\\com.unity.modules.vectorgraphics",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.uielements@1.0.0": {
+      "name": "com.unity.modules.uielements",
+      "displayName": "UIElements",
+      "resolvedPath": "C:\\Users\\alexl\\Downloads\\Sukaldari_ARCADE_BERDEA_BERRIRO_HASI_FINAL_GARBIA\\Sukaldari_ARCADE_FIX\\Library\\PackageCache\\com.unity.modules.uielements",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.imageconversion@1.0.0": {
+      "name": "com.unity.modules.imageconversion",
+      "displayName": "Image Conversion",
+      "resolvedPath": "C:\\Users\\alexl\\Downloads\\Sukaldari_ARCADE_BERDEA_BERRIRO_HASI_FINAL_GARBIA\\Sukaldari_ARCADE_FIX\\Library\\PackageCache\\com.unity.modules.imageconversion",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.imgui@1.0.0": {
+      "name": "com.unity.modules.imgui",
+      "displayName": "IMGUI",
+      "resolvedPath": "C:\\Users\\alexl\\Downloads\\Sukaldari_ARCADE_BERDEA_BERRIRO_HASI_FINAL_GARBIA\\Sukaldari_ARCADE_FIX\\Library\\PackageCache\\com.unity.modules.imgui",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.subsystems@1.0.0": {
+      "name": "com.unity.modules.subsystems",
+      "displayName": "Subsystems",
+      "resolvedPath": "C:\\Users\\alexl\\Downloads\\Sukaldari_ARCADE_BERDEA_BERRIRO_HASI_FINAL_GARBIA\\Sukaldari_ARCADE_FIX\\Library\\PackageCache\\com.unity.modules.subsystems",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.tilemap@1.0.0": {
+      "name": "com.unity.modules.tilemap",
+      "displayName": "Tilemap",
+      "resolvedPath": "C:\\Users\\alexl\\Downloads\\Sukaldari_ARCADE_BERDEA_BERRIRO_HASI_FINAL_GARBIA\\Sukaldari_ARCADE_FIX\\Library\\PackageCache\\com.unity.modules.tilemap",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.jsonserialize@1.0.0": {
+      "name": "com.unity.modules.jsonserialize",
+      "displayName": "JSONSerialize",
+      "resolvedPath": "C:\\Users\\alexl\\Downloads\\Sukaldari_ARCADE_BERDEA_BERRIRO_HASI_FINAL_GARBIA\\Sukaldari_ARCADE_FIX\\Library\\PackageCache\\com.unity.modules.jsonserialize",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.hierarchycore@1.0.0": {
+      "name": "com.unity.modules.hierarchycore",
+      "displayName": "Hierarchy Core",
+      "resolvedPath": "C:\\Users\\alexl\\Downloads\\Sukaldari_ARCADE_BERDEA_BERRIRO_HASI_FINAL_GARBIA\\Sukaldari_ARCADE_FIX\\Library\\PackageCache\\com.unity.modules.hierarchycore",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.physics@1.0.0": {
+      "name": "com.unity.modules.physics",
+      "displayName": "Physics",
+      "resolvedPath": "C:\\Users\\alexl\\Downloads\\Sukaldari_ARCADE_BERDEA_BERRIRO_HASI_FINAL_GARBIA\\Sukaldari_ARCADE_FIX\\Library\\PackageCache\\com.unity.modules.physics",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    }
+  }
+}
